@@ -354,26 +354,6 @@
   ],
   "12": [
     {
-      "date": "2025-12-15",
-      "deposit": null,
-      "balance": "ABA餘額2234       USTD餘額1354",
-      "expenses": [
-        "西班牙組：加油63+100車錢",
-        "阿寶組：補米跟廚房用品169"
-      ],
-      "total": "232"
-    },
-    {
-      "date": "2025-12-16",
-      "deposit": "USTD入款14728  USTD換ABA10000",
-      "balance": "ABA餘額7124       USTD餘額6082",
-      "expenses": [
-        "西班牙組：手續費110",
-        "大哥帳：大哥轉帳大頭5000"
-      ],
-      "total": "5210"
-    },
-    {
       "date": "2025-12-17",
       "deposit": null,
       "balance": "ABA餘額6268       USTD餘額6082",
